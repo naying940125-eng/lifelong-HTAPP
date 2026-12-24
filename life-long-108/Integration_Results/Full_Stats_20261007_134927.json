@@ -1,0 +1,32 @@
+{
+  "config": {
+    "num_agents": 10,
+    "num_walls": 80,
+    "enable_cache": true,
+    "enable_breaker": true
+  },
+  "total_steps": 500,
+  "final_throughput": 195,
+  "throughput_rate": 0.39,
+  "cache_stats": {
+    "hits": 0,
+    "misses": 258,
+    "hit_rate": 0.0,
+    "total_calls": 258,
+    "breaker_triggers": 53,
+    "dispatches": 197,
+    "skip_dispatches": 0,
+    "a_star_failures": 0
+  },
+  "latency_stats": {
+    "mean": 0.2286681628338415,
+    "median": 0.14860398368909955,
+    "std": 0.239736314525948,
+    "p95": 0.7297669944819063,
+    "p99": 1.247901259339415,
+    "min": 0.005458015948534012,
+    "max": 1.3774579856544733
+  },
+  "avg_queue_size": 280.832,
+  "avg_cache_size": 131.598
+}
